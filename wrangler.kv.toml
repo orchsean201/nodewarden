@@ -1,6 +1,7 @@
 name = "nodewarden"
 main = "src/index.ts"
 compatibility_date = "2024-01-01"
+workers_dev = false
 
 [build]
 command = "npm run build"
@@ -37,3 +38,6 @@ new_sqlite_classes = [ "NotificationsHub" ]
 [[migrations]]
 tag = "v2-backup-transfer-runner"
 new_sqlite_classes = [ "BackupTransferRunner" ]
+[[routes]]
+pattern = "vault.lunaso.dpdns.org"
+custom_domain = true
